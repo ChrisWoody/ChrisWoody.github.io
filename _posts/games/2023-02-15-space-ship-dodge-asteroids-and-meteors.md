@@ -16,7 +16,7 @@ excerpt: Move the spaceship to avoid the asteroids and meteors.
 Very simple game where you control a Space Ship and need to move it left/right to avoid the Asteroids and Meteors. The longer you avoid them the higher your score. The game and music will slow down if you get hit but ramp back up to normal.
 
 <div>
-    <a href="https://chriswoodcodes.net/SpaceShipDodgeAsteroidsAndMeteors/" class="btn btn--info">Play in your browser</a>
+    <a href="https://chriswoody.github.io/SpaceShipDodgeAsteroidsAndMeteors/" class="btn btn--info">Play in your browser</a>
     <a href="https://github.com/ChrisWoody/SpaceShipDodgeAsteroidsAndMeteors/" rel="noreferrer noopener" target="_blank" class="btn btn--primary">View the code on GitHub</a>
 </div>
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a Jekyll-based personal portfolio and blog site using the **Minimal Mistakes** remote theme, hosted on GitHub Pages at `chriswoodcodes.net`.
+This is a Jekyll-based personal portfolio and blog site using the **Minimal Mistakes** remote theme, hosted on GitHub Pages at `chriswoody.github.io`.
 
 ## Architecture
 

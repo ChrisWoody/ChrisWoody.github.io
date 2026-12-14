@@ -16,7 +16,7 @@ excerpt: An implementation of Conway's Game of Life in Blazor.
 A quick implementation of Conway's 'Game of Life' in Blazor, allowing you to setup a seed before starting the simulation.
 
 <div>
-    <a href="https://chriswoodcodes.net/GameOfLife/" rel="noreferrer noopener" target="_blank" class="btn btn--info">Play in your browser</a>
+    <a href="https://chriswoody.github.io/GameOfLife/" rel="noreferrer noopener" target="_blank" class="btn btn--info">Play in your browser</a>
     <a href="https://github.com/ChrisWoody/GameOfLife/" rel="noreferrer noopener" target="_blank" class="btn btn--primary">View the code on GitHub</a>
 </div>
 
